@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="252" viewBox="0 0 1080 252" role="img" aria-labelledby="title desc">
+  <title id="title">Duanxiang Liu · EDA Algorithm Engineer</title>
+  <desc id="desc">3D IC placement and parallel computing. Two stacked dies with rows of standard cells, macros and vertical connections.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".25">
+      <stop stop-color="#0c2035"/><stop offset="1" stop-color="#10374a"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#75cbc9" opacity=".24"/>
+    </pattern>
+    <pattern id="cells" width="46" height="30" patternUnits="userSpaceOnUse">
+      <path fill="#68ddc7" d="M0 0h14v7H0zM17 0h8v7h-8zM28 0h16v7H28zM1 20h7v7H1zM11 20h19v7H11zM33 20h10v7H33z"/>
+      <path fill="#479bab" d="M1 10h6v7H1zM10 10h18v7H10zM35 10h9v7h-9z"/>
+    </pattern>
+    <g id="die">
+      <path d="M0 0H226V186H0Z" fill="#0f4356" stroke="#8cebd9" stroke-width="2"/>
+      <path d="M8 8H218V178H8Z" fill="url(#cells)"/>
+      <path d="M8 75H218M88 8V178M158 8V178" stroke="#0f4356" stroke-width="6"/>
+      <path d="M8 75H218M88 8V178M158 8V178" stroke="#4f9caa" stroke-width="1"/>
+    </g>
+    <g id="macro">
+      <rect width="64" height="51" rx="2" fill="#0e4058" stroke="#102f44" stroke-width="6"/>
+      <rect width="64" height="51" rx="2" fill="#207a86" stroke="#acfff0" stroke-width="1.5"/>
+      <path d="M6 6H58V45H6ZM12 6V45M52 6V45" stroke="#8be5dc" stroke-width="1.4" fill="none"/>
+    </g>
+    <g id="link">
+      <path d="M0 0V78" fill="none" stroke="#ffcb75" stroke-width="1.8"/>
+      <circle r="3.8" fill="#ffda96"/><circle cy="78" r="3.8" fill="#ffda96"/>
+    </g>
+  </defs>
+  <rect width="1080" height="252" rx="16" fill="url(#bg)"/>
+  <path d="M558 0H1064Q1080 0 1080 16V236Q1080 252 1064 252H558Z" fill="url(#dots)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M48 61H81" stroke="#65e2c9" stroke-width="4"/>
+    <text x="95" y="67" fill="#76e6d1" font-size="18" font-weight="bold" letter-spacing="2.5">EDA ALGORITHM ENGINEER</text>
+    <text x="45" y="142" fill="#f4faff" font-size="62" font-weight="bold" letter-spacing="-2">Duanxiang Liu</text>
+    <text x="48" y="192" font-size="24" fill="#d0e4f1">3D IC Placement<tspan fill="#65e2c9">  ·  </tspan>Parallel Computing</text>
+  </g>
+  <g fill="none" stroke="#71d6cd" opacity=".34" stroke-dasharray="3 5">
+    <path d="M649 81V159M1020 94V172M816 18V96M852 158V236"/>
+  </g>
+  <g transform="matrix(.9 .34 -.9 .34 816 96)">
+    <use xlink:href="#die"/>
+    <use xlink:href="#macro" x="12" y="17"/>
+    <use xlink:href="#macro" x="95" y="117"/>
+    <path d="M23 114H88V75H158V130H207" stroke="#ffcf7c" stroke-width="3" fill="none"/>
+  </g>
+  <g transform="matrix(.9 .34 -.9 .34 816 18)">
+    <use xlink:href="#die"/>
+    <use xlink:href="#macro" x="90" y="16"/>
+    <use xlink:href="#macro" x="14" y="109"/>
+    <path d="M88 75V148H158V130H207M158 130V75H203" stroke="#ffcf7c" stroke-width="3" fill="none"/>
+  </g>
+  <use xlink:href="#link" x="762" y="98.24"/>
+  <use xlink:href="#link" x="841.2" y="115.92"/>
+  <use xlink:href="#link" x="885.3" y="132.58"/>
+  <use xlink:href="#link" x="931.2" y="112.52"/>
+</svg>
