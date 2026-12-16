@@ -12,11 +12,11 @@ Did an algorithm improve across the benchmark suite, or did a few cases move the
 
 [Compare results](https://duanxiangliu.github.io/AlgoBench-pages/) · [Source code](https://github.com/DuanxiangLiu/AlgoBench-pages)
 
-### [True3D-GP Viewer](https://duanxiangliu.github.io/True3D-GP-Viewer/)
+### [SiliconTwin 3D](https://duanxiangliu.github.io/SiliconTwin-3D/)
 
-Explore a simulated two-die layout. Select a cell to trace its connections across layers, then turn on the density map to see where cells cluster.
+Compare planar and stacked placements of the same netlist. Replay synthetic placement stages, trace inter-die connections and explore wirelength trade-offs.
 
-[Open the 3D viewer](https://duanxiangliu.github.io/True3D-GP-Viewer/) · [Source code](https://github.com/DuanxiangLiu/True3D-GP-Viewer)
+[Explore SiliconTwin 3D](https://duanxiangliu.github.io/SiliconTwin-3D/) · [Source code](https://github.com/DuanxiangLiu/SiliconTwin-3D)
 
 ## Technical expertise
 
